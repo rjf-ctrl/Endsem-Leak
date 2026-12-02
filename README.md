@@ -15,3 +15,8 @@ Your task is to investigate the evidence, follow the clues, and uncover the flag
 **Flag format:** `csc{...}`
 
 *Look closer. Connect the dots. Find the leak.*
+
+Deliverables: 
+Google doc writeup containing, (for each stage)
+- Flag captured
+- Brief explanation of tool used (if any), solving approach, screenshots of solves where relevant.
